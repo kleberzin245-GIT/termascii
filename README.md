@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/kleberzin245-GIT/termascii/actions/workflows/testes.yml"><img alt="Testes" src="https://github.com/kleberzin245-GIT/termascii/actions/workflows/testes.yml/badge.svg"></a>
   <img alt="Licença: MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-39ff14?style=flat-square">
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-b026ff?style=flat-square&logo=python&logoColor=white">
   <img alt="Versão 1.2.2" src="https://img.shields.io/badge/vers%C3%A3o-1.2.2-39ff14?style=flat-square">
